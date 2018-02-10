@@ -1,7 +1,7 @@
 # Invoices
-as a product owner I should have a list of passed invoices
-have the ability to easily create new invoices
-be able to download invoices as pdf
-create invoice for specific products
-create invoice for specific time period
+As a product owner I should have a list of passed invoices,
+Have the ability to easily create new invoices.
+Be able to download invoices as pdf.
+Create invoice for specific products.
+Create invoice for specific time period.
 
